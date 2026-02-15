@@ -1,0 +1,199 @@
+:root {
+    --color-cream: #faf9f6;
+    --color-warm-white: #f5f3ef;
+    --color-soft-green: #7a9e7e;
+    --color-deep-green: #2d4a3e;
+    --color-luminescence: #e8f4f8;
+    --color-text: #3d3d3d;
+    --color-text-light: #6b6b6b;
+    --color-accent: #9b8aa5;
+    --font-body: 'Crimson Text', Georgia, serif;
+    --font-ui: 'Inter', -apple-system, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-text);
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+header {
+    text-align: center;
+    padding: 4rem 2rem 3rem;
+    background: linear-gradient(to bottom, var(--color-luminescence) 0%, var(--color-cream) 100%);
+}
+
+.moon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.8;
+}
+
+h1 {
+    font-family: var(--font-body);
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--color-deep-green);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-family: var(--font-ui);
+    font-size: 1rem;
+    color: var(--color-text-light);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(122, 158, 126, 0.2);
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    color: var(--color-deep-green);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-family: var(--font-ui);
+    font-size: 1.1rem;
+    color: var(--color-deep-green);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+li strong {
+    color: var(--color-deep-green);
+    font-weight: 600;
+}
+
+a {
+    color: var(--color-soft-green);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+}
+
+a:hover {
+    border-bottom-color: var(--color-soft-green);
+}
+
+.welcome p {
+    font-size: 1.1rem;
+}
+
+.seed-note {
+    font-style: italic;
+    color: var(--color-text-light);
+    margin-bottom: 1rem;
+}
+
+.project {
+    background: var(--color-warm-white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 3px solid var(--color-soft-green);
+}
+
+.project p {
+    margin-bottom: 0.75rem;
+}
+
+.roots {
+    background: var(--color-luminescence);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--color-deep-green);
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.quote-attribution {
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin-bottom: 0;
+}
+
+.connection {
+    background: var(--color-warm-white);
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.small {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+}
+
+footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: var(--color-warm-white);
+    border-top: 1px solid rgba(122, 158, 126, 0.2);
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    main {
+        padding: 1.5rem;
+    }
+    
+    .project, .roots, .connection {
+        padding: 1.25rem;
+    }
+}
